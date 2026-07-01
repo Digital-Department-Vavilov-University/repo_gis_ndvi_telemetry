@@ -1,0 +1,7 @@
+zone_id,mission_id,flight_time_s,altitude_m,speed_mps,coverage_quality,battery_drop_pct
+Z01,M001,38,60,11.5,0.96,3.1
+Z02,M001,41,60,11.8,0.93,3.4
+Z03,M001,47,58,10.9,0.88,4.0
+Z04,M001,50,57,10.5,0.84,4.4
+Z05,M001,39,60,11.7,0.95,3.2
+Z06,M001,46,59,10.8,0.87,4.1
